@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistente Educativo</title>
+<style>
+  :root { --fondo:#ffffff; --texto:#1f2328; --suave:#57606a; --linea:#d0d7de; --acento:#0b5cad; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0d1117; --texto:#e6edf3; --suave:#9198a1; --linea:#30363d; --acento:#58a6ff; } }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+  h1 { font-size:1.9rem; margin:0 0 .25rem; }
+  h2 { font-size:1.2rem; margin:2.2rem 0 .5rem; padding-top:1rem; border-top:1px solid var(--linea); }
+  p.sub { color:var(--suave); margin:0 0 1.5rem; }
+  a { color:var(--acento); }
+  li { margin:.3rem 0; }
+  footer { margin-top:3rem; color:var(--suave); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Asistente Educativo</h1>
+  <p class="sub">Herramienta privada de una familia para organizar las tareas escolares de sus hijos.</p>
+
+  <p>Asistente Educativo es un programa que se ejecuta en la computadora de la familia. Copia las
+  tareas de Google Classroom de cada alumno, prepara un plan de estudio diario, envía recordatorios
+  a los padres y ofrece un tutor que guía al alumno con preguntas en lugar de darle las respuestas.
+  No es un servicio público: solo pueden usarlo las cuentas que la familia autoriza.</p>
+
+  <p><a href="#privacidad">Política de privacidad</a> · <a href="#condiciones">Condiciones de uso</a></p>
+
+  <h2 id="privacidad">Política de privacidad</h2>
+  <p><em>Última actualización: 26 de noviembre de 2026.</em></p>
+
+  <p><strong>Qué datos de Google se leen.</strong> Con el permiso del alumno, y siempre en modo de
+  solo lectura, el programa lee de Google Classroom: sus clases, los temas, las tareas y su estado
+  de entrega, los materiales y avisos de los maestros, y el nombre de los maestros de cada clase.
+  El programa nunca entrega, modifica ni borra nada en Google Classroom.</p>
+
+  <p><strong>Dónde se guardan.</strong> Los datos se guardan únicamente en la computadora de la
+  familia. El permiso de acceso de Google se guarda en el Administrador de credenciales de Windows
+  de la cuenta de uno de los padres. El programa nunca ve ni guarda la contraseña del alumno.</p>
+
+  <p><strong>Para qué se usan.</strong> Solo para mostrar al alumno y a sus padres las tareas
+  pendientes, preparar el plan de estudio, enviar recordatorios y dar contexto al tutor.</p>
+
+  <p><strong>Con quién se comparten.</strong> Los datos no se venden, no se usan para publicidad y no
+  se comparten con nadie. La única excepción: cuando el alumno usa el tutor, la conversación y la
+  información de la tarea de la que habla se envían a la API de Anthropic (Claude) para generar la
+  respuesta. Los recordatorios pueden enviarse al correo de los padres.</p>
+
+  <p><strong>Uso limitado.</strong> El uso y la transferencia a cualquier otra aplicación de la
+  información recibida de las API de Google cumplirán con la
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos del
+  usuario de los servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+  <p><strong>Cómo retirar el acceso.</strong> El alumno puede retirar el permiso en cualquier momento
+  desde <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  Los padres pueden borrar los datos guardados en la computadora cuando lo deseen.</p>
+
+  <h2 id="condiciones">Condiciones de uso</h2>
+  <p>Asistente Educativo es de uso privado y familiar, se ofrece sin costo y sin garantías. La
+  información de las plataformas escolares es una copia que puede estar desactualizada: la
+  plataforma de la escuela siempre tiene la información correcta.</p>
+
+  <h2 id="contacto">Contacto</h2>
+  <p>munizagasosa@googlegroups.com</p>
+
+  <footer>Asistente Educativo · proyecto familiar sin fines de lucro</footer>
+</main>
+</body>
+</html>
